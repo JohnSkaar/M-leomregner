@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Omregn",
-    "slug": "omregn",
+    "slug": "unit-converter",
     "owner": "solidplanas",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -34,6 +34,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "190d4b22-304c-47e8-ba89-902aa7d3a5de"
+      }
     }
   }
 }
