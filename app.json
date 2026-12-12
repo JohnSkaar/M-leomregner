@@ -15,7 +15,6 @@
     },
     "ios": {
       "bundleIdentifier": "no.solidplan.omregn",
-      "buildNumber": "1",
       "supportsTablet": false,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
@@ -23,7 +22,6 @@
     },
     "android": {
       "package": "no.solidplan.omregn",
-      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#101828",
         "foregroundImage": "./assets/android-icon-foreground.png",
