@@ -13,7 +13,7 @@
       "backgroundColor": "#101828"
     },
     "ios": {
-      "bundleIdentifier": "no.omregn.app",
+      "bundleIdentifier": "no.solidplan.omregn",
       "buildNumber": "1",
       "supportsTablet": false,
       "infoPlist": {
@@ -21,7 +21,7 @@
       }
     },
     "android": {
-      "package": "no.omregn.app",
+      "package": "no.solidplan.omregn",
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#101828",

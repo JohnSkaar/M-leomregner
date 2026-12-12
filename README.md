@@ -27,9 +27,9 @@ npm run typecheck
 | Apple Developer Program | 99 USD per år | Godkjenning tar fra noen timer til et par dager |
 | Google Play Console | 25 USD én gang | Nye personlige kontoer må teste med 12 testere i 14 dager før lansering |
 
-### 2. Velg app-ID
-Bytt `no.omregn.app` i `app.json` (`ios.bundleIdentifier` og `android.package`) til en ID du eier,
-f.eks. `no.dittnavn.omregn`. Den kan ikke endres etter første opplasting.
+### 2. App-ID
+App-ID-en er `no.solidplan.omregn` (`ios.bundleIdentifier` og `android.package` i `app.json`).
+Den kan ikke endres etter første opplasting til butikkene.
 
 ### 3. Test på egen telefon
 ```bash
